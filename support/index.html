@@ -13,6 +13,15 @@
     }
     h1, h2 { line-height: 1.25; }
     h2 { margin-top: 2rem; }
+    .apps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+      column-gap: 2rem;
+      row-gap: 1.25rem;
+    }
+    .apps h3 { margin: 0 0 .25rem; }
+    .apps p { margin: 0; }
+    footer { margin-top: 2rem; }
   </style>
 </head>
 <body>
@@ -22,16 +31,41 @@
     <p>Include the app name and a short description of what happened. If you’re reporting a problem, include your device model, operating system version, and the steps to reproduce it, if known.</p>
 
     <h2>Apps we support</h2>
-    <ul>
-      <li>Backgammon Bot</li>
-      <li>Belot</li>
-      <li>CalmCue</li>
-      <li>Card Crunch</li>
-      <li>Don’t Touch the Purple</li>
-      <li>Memory Game</li>
-      <li>PicoBrain</li>
-      <li>Seora</li>
-    </ul>
+    <div class="apps">
+      <section>
+        <h3>Backgammon Bot</h3>
+        <p>Play full backgammon matches offline against one of four computer levels or share a device for two-player games. Choose the match length, enter dice manually or roll in the app, and learn the rules with the built-in guide.</p>
+      </section>
+      <section>
+        <h3>Belot</h3>
+        <p>Play the classic four-player partnership card game with three computer players. The table handles bidding, declarations, and scoring, while legal-card highlighting and a built-in guide help you learn the rules.</p>
+      </section>
+      <section>
+        <h3>CalmCue</h3>
+        <p>Plan tasks, appointments, routines, and long-term goals in one place. Use reminders and focus timers to work through your day, and get optional AI suggestions for breaking tasks into smaller steps.</p>
+      </section>
+      <section>
+        <h3>Card Crunch</h3>
+        <p>Swap cards on a 5×5 grid to form straights, flushes, full houses, and other combinations. Cleared cards make room for new ones and can trigger cascades. Play offline and save high scores on your device.</p>
+      </section>
+      <section>
+        <h3>Don’t Touch the Purple</h3>
+        <p>Tap lit targets while avoiding purple in a 60-second reflex game. The pace picks up as you play, accurate streaks can earn extra time, and a single purple tap ends the run.</p>
+      </section>
+      <section>
+        <h3>Memory Game</h3>
+        <p>Flip tiles and find every matching pair in as few moves as possible. Choose a 4×4 or 4×6 board and one of six themes, including animals, road signs, and numbers.</p>
+      </section>
+      <section>
+        <h3>PicoBrain</h3>
+        <p>Chat with an AI model running on your device. Use text, voice, or images where the model supports them. You can also enable web search or connect to a compatible model server.</p>
+      </section>
+      <section>
+        <h3>Seora</h3>
+        <p>Create a birth profile and explore daily readings that combine tarot, moon phases, astrology, and personal cycles. The app also includes a 36-card Lenormand table for reflection and entertainment.</p>
+      </section>
+    </div>
   </main>
+  <footer><a href="../privacy/">Privacy Policy</a></footer>
 </body>
 </html>
